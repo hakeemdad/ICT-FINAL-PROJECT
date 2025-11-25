@@ -1,0 +1,314 @@
+/* ===========================
+     NETFLIX STYLE THEME
+=========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* --- HEADER --- */
+header {
+  background: #141414;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #99000030;
+}
+
+header h1 {
+  color: #e50914;
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: #e5e5e5;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 18px;
+}
+
+nav a:hover,
+nav a.active {
+  color: #e50914;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+  background: url("Image1.png"), linear-gradient(to right, #000000aa, #000000cc);
+  background-blend-mode: darken;
+  background-size: cover;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  background: #e50914;
+  border: none;
+  padding: 12px 28px;
+  font-size: 18px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background: #b20710;
+}
+
+/* --- MOVIE GRID --- */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+  padding: 0 40px;
+}
+
+.movie-card {
+  background: #141414;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.08);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.movie-card h4 {
+  padding: 10px;
+  text-align: center;
+}
+
+.movie-card p {
+  text-align: center;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+/* --- SEARCH BOX --- */
+#searchBox {
+  width: 60%;
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  margin-top: 20px;
+  font-size: 16px;
+}
+#bookBtn {
+  background: #e50914;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+#bookBtn:hover {
+  background: #b20710;
+}
+
+/* --- MOVIE DETAIL PAGE --- */
+#moviePage {
+  min-height: 90vh;
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.detail-box {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 40px;
+  border-radius: 10px;
+  width: 70%;
+  max-width: 700px;
+  text-align: center;
+}
+
+.detail-box h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.detail-box button {
+  margin-top: 20px;
+  background: #e50914;
+  padding: 12px 20px;
+  font-size: 17px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.detail-box button:hover {
+  background: #b20710;
+}
+
+/* --- BOOKING SEATS --- */
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 45px);
+  gap: 12px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.seat {
+  width: 45px;
+  height: 45px;
+  background: #333;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.seat.selected {
+  background: #e50914;
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #141414;
+  padding: 12px;
+  text-align: center;
+  color: #bbb;
+  margin-top: 40px;
+}
+
+
+/* =================================================
+        ABOUT PAGE
+================================================= */
+
+#aboutPage {
+  padding: 80px 40px;
+  background: #000;
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+}
+
+.about-wrapper {
+  width: 85%;
+  max-width: 950px;
+  background: #141414;
+  padding: 45px;
+  border-radius: 14px;
+  box-shadow: 0 0 25px #e5091420;
+}
+
+.about-wrapper h2 {
+  color: #e50914;
+  font-size: 45px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.about-wrapper p {
+  color: #e5e5e5;
+  font-size: 18px;
+  line-height: 1.7;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+/* --- FEATURE CARDS --- */
+.about-features {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.feature-box {
+  background: #1b1b1b;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid #333;
+  transition: 0.3s;
+}
+
+.feature-box:hover {
+  transform: scale(1.06);
+  border-color: #e50914;
+}
+
+.feature-box h3 {
+  color: #e50914;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.feature-box p {
+  color: #ccc;
+  font-size: 16px;
+}
+
+.contact form {
+  width: 80%;
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #222;
+  color: white;
+  font-size: 16px;
+}
+
+.contact textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact button {
+  background: #e50914;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #b20710;
+}
